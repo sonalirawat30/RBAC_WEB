@@ -1,0 +1,71 @@
+{
+  "users": [
+    {
+      "id": "95657",
+      "username": "EMP1",
+      "email": "emp1@gmail.com",
+      "role": "Employee",
+      "password": "1234"
+    },
+    {
+      "id": 729271,
+      "username": "Admin12",
+      "email": "asmin12@gmial.com",
+      "role": "Admin",
+      "password": "1234"
+    },
+    {
+      "id": 74648,
+      "username": "admin45",
+      "email": "admin1@gmial.com",
+      "role": "Admin",
+      "password": "1234"
+    }
+  ],
+  "roles": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "permissions": {
+        "route": [
+          "dashboard",
+          "users",
+          "roles"
+        ],
+        "permission": [
+          "add_user",
+          "edit_user",
+          "delete_user"
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "name": "Manager",
+      "permissions": {
+        "route": [
+          "dashboard"
+        ],
+        "permission": []
+      }
+    },
+    {
+      "id": null,
+      "name": "Employee",
+      "permissions": {
+        "route": [
+          "dashboard"
+        ],
+        "permission": []
+      }
+    }
+  ],
+  "login": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "1234",
+      "role": "Admin"
+    }
+  ]
+}

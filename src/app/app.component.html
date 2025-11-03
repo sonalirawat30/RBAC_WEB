@@ -1,0 +1,15 @@
+<div *ngIf="!isLoginPage">
+  <app-headers></app-headers>
+  <div class="flex">
+    <div class="w-1/5 bg-gray-100 h-[calc(100vh-64px)]">
+      <app-sidenav></app-sidenav>
+    </div>
+    <div class="w-4/5 p-4">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+</div>
+
+<div *ngIf="isLoginPage">
+  <router-outlet></router-outlet>
+</div>

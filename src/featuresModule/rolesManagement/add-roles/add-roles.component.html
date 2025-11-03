@@ -1,0 +1,27 @@
+<form [formGroup]="roleForm">
+  <mat-form-field appearance="fill">
+    <mat-label>Role Name</mat-label>
+    <input matInput formControlName="name" />
+  </mat-form-field>
+
+  <div formGroupName="permissions">
+    <h4>Assign Pages</h4>
+    <mat-selection-list formControlName="route">
+      <mat-list-option *ngFor="let page of availablePages" [value]="page">
+        {{ page }}
+      </mat-list-option>
+    </mat-selection-list>
+
+    <h4>Permission</h4>
+    <mat-selection-list formControlName="permission">
+      <mat-list-option *ngFor="let feat of availableFeatures" [value]="feat">
+        {{ feat }}
+      </mat-list-option>
+    </mat-selection-list>
+  </div>
+
+  <div class="actions">
+    <button mat-button (click)="close()">Cancel</button>
+    <button mat-raised-button color="primary" (click)="onSubmit()">Save</button>
+  </div>
+</form>

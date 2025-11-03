@@ -1,0 +1,12 @@
+.main-container {
+  display: flex;
+  margin-top: 60px; /* header height */
+}
+
+.content {
+  flex-grow: 1;
+  margin-left: 220px; /* sidenav width */
+  padding: 20px 30px;
+  background-color: #fafafa;
+  min-height: calc(100vh - 60px);
+}

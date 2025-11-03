@@ -1,0 +1,28 @@
+:host {
+  position: fixed;
+  top: 64px; /* same as header height */
+  left: 0;
+  width: 220px;
+  height: calc(100vh - 64px);
+  background-color: #fafafa;
+  border-right: 1px solid #ddd;
+  overflow-y: auto;
+}
+
+mat-nav-list a {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+mat-nav-list a:hover {
+  background-color: #e3f2fd;
+}
+
+mat-icon {
+  margin-right: 12px;
+  color: #3f51b5;
+}
